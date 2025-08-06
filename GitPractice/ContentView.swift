@@ -9,12 +9,16 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Text("Change 1")
-            Image("cute cat")
-            Text("This is a picture of a cat and it looks super duper adorable and sweet!!! :D")
+        ZStack {
+            Color(.systemCyan)
+            VStack {
+                Text("Change 1")
+                Image("cute cat")
+                Text("This is a picture of a cat and it looks super duper adorable and sweet!!! :D")
+            }
+            .padding()
         }
-        .padding()
+       
     }
 }
 
